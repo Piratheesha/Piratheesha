@@ -49,6 +49,6 @@ I am a **Computer Science with Artificial Intelligence** student at **NIBM KIC, 
 ---
 
 ### Connect With Me
-- **Portfolio:** [Your Portfolio Link]
+- **Portfolio:** [(https://piratheesha.github.io/My_Portfolio/)]
 - **LinkedIn:** [Your LinkedIn Link]
-- **Email:** your.email@example.com
+- **Email:** piratheeshaambi01@gmail.com
