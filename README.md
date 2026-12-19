@@ -1,6 +1,8 @@
 ### Hi, I'm Piratheesha 👋
 
-I am a Computer Science with Artificial Intelligence student at NIBM, Sri Lanka, currently pursuing my Higher National Diploma (HND) after completing the one-year Diploma (DCSAI). I focus on **Machine Learning**, **Natural Language Processing (NLP)**, **Computer Vision** and **Full-Stack Web Development**, and I enjoy turning theory into practical, working projects.
+I am a **Computer Science with Artificial Intelligence** student at **NIBM, Sri Lanka**, currently pursuing my **Higher National Diploma (HND)** after completing the one-year **Diploma (DCSAI)**. I am passionate about building **intelligent systems**, with a focus on **machine learning**, **computer vision** and **natural language processing**. My studies also cover **IoT**, **robotics** and **cloud-based solutions**, which help me connect AI with real-world applications. I enjoy turning theory into **working projects** through hands-on practice, **hackathons** and continuous learning. I am looking for an **AI Engineer internship** where I can apply my skills and grow as a developer.
+
+---
 
 ---
 
