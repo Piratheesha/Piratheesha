@@ -1,30 +1,34 @@
-### Hi, I'm Piratheesha
+### Hi, I'm Piratheesha 👋
 
-I am a Computer Science undergraduate focused on **Full-Stack Web Development**, **Natural Language Processing (NLP)**, and **Embedded IoT Systems**. I enjoy building practical software solutions and working on collaborative technical projects.
+I am a Computer Science with Artificial Intelligence student at NIBM, Sri Lanka, currently pursuing my Higher National Diploma (HND) after completing the one-year Diploma (DCSAI). I focus on **Machine Learning**, **Natural Language Processing (NLP)**, **Computer Vision** and **Full-Stack Web Development**, and I enjoy turning theory into practical, working projects.
 
 ---
 
 ### About Me
-- Currently focusing on full-stack applications (`Node.js`, `Express`, `React`, `MongoDB`) and AI/ML research.
-- Working on code-mixed and romanized **Sinhala & Tamil NLP** (hate speech and sentiment detection).
-- Experienced with **ESP32** microcontrollers, sensor integration, and real-time **Firebase** telemetry.
-- Open to **Software Engineering** or **AI/ML Internships** and collaborative projects.
+- Currently building full-stack applications with `React`, `Node.js`, `Express` and `MongoDB Atlas`.
+- Working on an **NLP research project** on detecting emotional manipulation in online English conversations.
+- Building computer vision applications with `OpenCV` and `MediaPipe`.
+- Experienced with **IoT and Embedded Systems**, including microcontrollers, motor control and communication protocols (I2C, SPI, UART).
+- Open to **AI Engineer / AI-ML Internships** and collaborative projects.
 
 ---
 
 ### Featured Projects
 
-- **[Loyalty360 SaaS](https://github.com/JeenanthR/loyalty360-saas)**  
-  A multi-role full-stack loyalty web application featuring Business Owner, Cashier POS, Customer, and Platform Admin interfaces built with Node.js, Express, MongoDB Atlas, and React (Vite).
+- **[Loyalty360 SaaS](https://github.com/your-username/loyalty360)**  
+  A multi-tenant customer loyalty and rewards platform built for the NIBM NoSQL Hackathon 2026, using React, Node.js, Express and MongoDB Atlas, with JWT authentication and role-based access.
 
-- **Autonomous Medical Monitoring Robot**  
-  An ESP32-based four-wheel line-following robot integrated with MAX30102/MAX30105 (heart rate & SpO2), DHT22 (temperature), and ultrasonic obstacle sensors with real-time Firebase telemetry.
+- **AI Palm Reading and Chatbot App**  
+  A Digital Image Processing project that analyses palm images using OpenCV and MediaPipe, with a Streamlit interface and a Gemini-powered RAG chatbot.
 
-- **Irubaasha**  
-  A collaborative educational web platform designed to help children learn and translate between Sinhala and Tamil.
+- **Customer Segmentation (K-Means)**  
+  A customer segmentation project on retail data using K-Means clustering, deployed as a Flask web application.
 
-- **Sinhala & Tamil NLP Research**  
-  Ongoing research project focused on hate speech and sentiment analysis in code-mixed/romanized Sinhala and Tamil text using baseline models and transformer fine-tuning (mBERT, XLM-R).
+- **Emotional Manipulation Detection (NLP)**  
+  An ongoing project on detecting emotional manipulation in online conversations, with the MentalManip dataset (ACL 2024) as a key reference.
+
+- **Currency Exchange Rate Analysis**  
+  A group data science project covering the full pipeline from EDA and hypothesis testing to regression and clustering on Sri Lanka's unofficial exchange rate data.
 
 ---
 
@@ -32,12 +36,13 @@ I am a Computer Science undergraduate focused on **Full-Stack Web Development**,
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, Python, C/C++ (Arduino) |
+| **Languages** | Python, Java, JavaScript, SQL |
 | **Frontend** | React, Vite, HTML, CSS |
-| **Backend & Database** | Node.js, Express.js, MongoDB Atlas, Firebase Realtime Database |
-| **Hardware & IoT** | ESP32, Arduino Uno, FreeRTOS, Sensor Integration |
-| **AI / NLP** | Dataset Annotation, XLM-R, mBERT (in progress) |
-| **Tools** | Git, GitHub, PowerShell, Arduino IDE |
+| **Backend & Database** | Node.js, Express.js, Flask, MongoDB Atlas, MySQL |
+| **AI / ML / Data** | NumPy, Pandas, K-Means, KNN, Naive Bayes, Decision Trees, Regression, NLP |
+| **Computer Vision** | OpenCV, MediaPipe, Image Processing |
+| **Hardware & IoT** | Embedded Systems, ATmega328P, Motor Control (L298N, PWM), I2C, SPI, UART |
+| **Tools** | Git, GitHub, VS Code, Streamlit, Thunder Client |
 
 ---
 
